@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kuytu Balık — Seafood on the Karaköy waterfront, honest prices</title>
+<meta name="description" content="Small fish house on the Karaköy waterfront: grilled fish, fish wrap, meze and rakı with a Bosphorus view. Clear prices, fish weighed at your table, itemised bill. Open daily 10:00–02:00.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/grass-cs/AABkmLckg9nztSLeiVlGSwI93bDBjqCTZ4q8rj1gyVvEOpGUTVcVfRerfUCyYywAePrwWx9POgTaioPgXhl35JvaRTCLdEEhvQ-d-Q4qoiDn61dGLRfUKabhbNXkowDX5TkkX6pUUQio3BXI39wI=w1200">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{
+  --bg:#08131f;--bg-alt:#0c1b2b;--fg:#f4ecdc;--muted:#a3b3c4;--card:#0f2134;--line:rgba(244,236,220,.12);
+  --accent:#f4b942;--on-accent:#08131f;--accent-soft:rgba(244,185,66,.13);
+  --nav-bg:rgba(8,19,31,.85);--radius:20px;
+  --font-display:'Playfair Display',Georgia,serif;--font-body:'Manrope',system-ui,sans-serif;--display-weight:800;--display-tracking:-.01em;
+}
+em.g{font-style:italic;color:var(--accent)}
+.hero{--hero-overlay:linear-gradient(180deg,rgba(8,19,31,.5),rgba(8,19,31,.1) 40%,rgba(8,19,31,.94))}
+.hero h1{max-width:14ch}
+.lights{height:46px;position:relative;overflow:hidden}
+.lights::before{content:"";position:absolute;left:-2%;right:-2%;top:-30px;height:60px;border-bottom:1.5px solid rgba(244,236,220,.25);border-radius:0 0 50% 50%/0 0 100% 100%}
+.lights::after{content:"";position:absolute;inset:8px 0 0;background:radial-gradient(circle,#ffd77a 0 3px,rgba(255,200,90,.35) 4px,transparent 10px) 0 0/56px 30px repeat-x;filter:drop-shadow(0 0 6px #f4b942);animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.65}}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feat{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.feat .ph{aspect-ratio:4/5;overflow:hidden}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.feat:hover .ph img{transform:scale(1.06)}
+.feat .ph.emoji{display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 50% 40%,rgba(244,185,66,.25),transparent 60%),var(--bg-alt)}
+.feat-body{padding:24px}
+.feat h3{font-size:24px}
+.feat p{color:var(--muted);font-size:15px;margin-top:8px}
+.promise{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.receipt{background:#fbf6ea;color:#1d2733;border-radius:6px;padding:40px 36px 46px;position:relative;font-family:var(--font-body);box-shadow:0 40px 90px -40px rgba(0,0,0,.8);transform:rotate(-1.2deg)}
+.receipt::before,.receipt::after{content:"";position:absolute;left:0;right:0;height:14px;background:radial-gradient(circle at 7px -2px,transparent 8px,#fbf6ea 9px) 0 0/14px 14px repeat-x}
+.receipt::before{top:-13px;transform:rotate(180deg)}
+.receipt::after{bottom:-13px}
+.receipt h3{font-family:var(--font-display);font-size:30px;text-align:center}
+.receipt .sub{text-align:center;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#6a7480;margin:8px 0 24px}
+.rline{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:15px 0;border-top:1.5px dashed #c9c1ae}
+.rline svg{width:22px;height:22px;color:#0f7a4a;margin-top:2px}
+.rline b{display:block;font-size:16.5px}
+.rline span{font-size:14.5px;color:#4b5563}
+.rtotal{display:flex;justify-content:space-between;border-top:2px solid #1d2733;margin-top:6px;padding-top:16px;font-weight:800;font-size:18px;font-family:ui-monospace,Menlo,monospace}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px}
+.q-row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line)}
+.q-row b{font-size:16px}.q-row small{display:block;color:var(--muted);font-size:13px}
+.step{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.step button{all:unset;cursor:pointer;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--fg)}
+.step button:hover{background:var(--accent-soft);color:var(--accent)}
+.step output{min-width:22px;text-align:center;font-weight:800}
+.q-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.q-meta label{font-size:13px;color:var(--muted);display:grid;gap:6px}
+.q-meta input{all:unset;border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--fg);font-weight:700}
+.quote .btn{width:100%}
+.review-feature{--feature-bg:linear-gradient(140deg,#f4b942,#e8892c);--feature-fg:#08131f}
+.score .five{font-family:var(--font-display);font-size:84px;line-height:1;color:var(--accent)}
+.item-price.tbd{color:var(--muted);font-family:var(--font-body);font-size:15px;letter-spacing:.2em}
+.item-name small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+@media(max-width:1060px){.feats{grid-template-columns:1fr 1fr}.promise{grid-template-columns:1fr}}
+@media(max-width:560px){.feats{grid-template-columns:1fr}.q-meta{grid-template-columns:1fr}.receipt{padding:34px 22px 40px}}
+</style>
+</head>
+<body data-phone="905344112147" data-hours='["10:00-02:00","10:00-02:00","10:00-02:00","10:00-02:00","10:00-02:00","10:00-02:00","10:00-02:00"]'>
+
+<header class="nav">
+  <div class="container">
+    <a href="#top" class="brand">Kuytu Balık<small>Karaköy · on the water</small></a>
+    <nav class="nav-links">
+      <a href="#promise" data-i18n="nav.promise">Price promise</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" data-i18n="nav.visit">Find us</a>
+    </nav>
+    <div class="lang"><button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+    <a class="btn btn-primary btn-sm btn-nav" data-wa="book"><i data-icon="wa"></i><span data-i18n="cta.book.short">Book a table</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLckg9nztSLeiVlGSwI93bDBjqCTZ4q8rj1gyVvEOpGUTVcVfRerfUCyYywAePrwWx9POgTaioPgXhl35JvaRTCLdEEhvQ-d-Q4qoiDn61dGLRfUKabhbNXkowDX5TkkX6pUUQio3BXI39wI=w2200" alt="Kuytu Balık on the Karaköy waterfront at night"></div>
+  <div class="container hero-content">
+    <span class="eyebrow" data-i18n="hero.eyebrow">Karaköy waterfront · right by the sea</span>
+    <h1 style="margin-top:20px" data-i18n="hero.h1">Grilled fish on the water. <em class="g">Honest prices.</em></h1>
+    <p class="lead" data-i18n="hero.lead">A small, salty fish house right on the water. Fish off the grill, cold meze, rakı, and a fish wrap one guest liked more than the famous one down the street. Every price is written down before you order.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#quote"><i data-icon="receipt"></i><span data-i18n="cta.quote">Get your total before you come</span></a>
+      <a class="btn btn-ghost" data-wa="book"><i data-icon="wa"></i><span data-i18n="cta.book">Book a table</span></a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><span class="stars" data-stars="5"></span><span data-i18n="hero.five">565 five-star Google reviews</span></span>
+      <span class="pill"><i data-icon="wave"></i><span data-i18n="hero.view">Bosphorus view</span></span>
+      <span class="pill" data-status></span>
+    </div>
+  </div>
+</section>
+
+<div class="lights" aria-hidden="true"></div>
+
+<section class="section" style="padding-top:60px">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="f.eyebrow">Why people stop here</span><h2 data-i18n="f.h2">A <em class="g">kuytu</em> — a hidden corner — by the sea</h2><p data-i18n="f.p">Kuytu is Turkish for a quiet, tucked-away corner. Ours sits right on the waterfront, and the ferries go past while you eat.</p></div>
+    <div class="feats">
+      <article class="feat reveal"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeqo4MNVi1t2TYWw4hoclgqcREWuXnRHlAo7LJ2tt5DnFwpYkOQlr5iuSA4O2_dJ2lTFtDzVvbjbjompEdxqKpl5pFQ8HTMIVeVy2Gr3479DaYkQkie4o6tvCOZWtsZWpQ41fI2ph8PQl2r=w800" alt="Kuytu Balık terrace at dusk" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.1h">The view</h3><p data-i18n="f.1p">Tables on the waterfront, string lights after dark, and the Bosphorus right there.</p></div></article>
+      <article class="feat reveal d1"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfir-967ufNk28M2tYVaXl0qeXptBnDdsZAKtj-FGrVSRTzxayYvdb_xK2Lmyso2jp1v668z2RaVi3KshYM9o6dBamQ7emPyMMntKYG9Lh_OsbZC-hOV71C1I0Fi8VbdQRep6u_2f3NI1g=w800" alt="Grilled fish and a fish wrap" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.2h">The fish wrap</h3><p data-i18n="f.2p">One guest wrote that they'd eaten at the famous place too, and ours was better. Grilled fish in lavash, done our way.</p></div></article>
+      <article class="feat reveal d2"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfaISLFFXHAxbsizqaD-ElsBq_7s9tw0bq7ZOKtm995WLQrBRrHszvn6nwg0lottjoGpBWsxxFOx5_Wdf6ckLeFJL0oAyLqy_UrRVLw_bqJCyEqQf_85NDqn_wzdr3Y1ktXKPqsJZy2br4h=w800" alt="Grilled sea bream with greens and lemon" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.3h">Meze & rakı</h3><p data-i18n="f.3p">Cold meze from the tray, fish of the day, a bottle of rakı. The speakers play ABBA and Queen, and nobody complains.</p></div></article>
+      <article class="feat reveal d3"><div class="ph emoji" aria-hidden="true">🐈🐓</div><div class="feat-body"><h3 data-i18n="f.4h">The neighbours</h3><p data-i18n="f.4p">A few cats, some chickens and one very sure-of-himself rooster live outside. Some guests come back just to see them.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="promise">
+  <div class="container promise">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="p.eyebrow">Our price promise</span>
+      <h2 style="font-size:clamp(36px,4.6vw,60px);margin-top:18px" data-i18n="p.h2">The waterfront has a reputation. <em class="g">We'd rather have yours.</em></h2>
+      <p class="muted" style="margin-top:20px;font-size:18px" data-i18n="p.p">Seaside places in Istanbul have a name for bills that don't match the menu. We'd rather you leave happy and come back, so here's how we do it.</p>
+      <div class="hero-ctas"><a class="btn btn-primary" href="#quote"><i data-icon="receipt"></i><span data-i18n="cta.quote">Get your total before you come</span></a></div>
+    </div>
+    <div class="receipt reveal d2">
+      <h3>Kuytu Balık</h3>
+      <div class="sub">· · · price promise · · ·</div>
+      <div class="rline"><i data-icon="check"></i><div><b data-i18n="p.1h">A price for every dish, in your language</b><span data-i18n="p.1p">Printed menu in English, Turkish and Russian, at your table and on this page.</span></div></div>
+      <div class="rline"><i data-icon="scale"></i><div><b data-i18n="p.2h">Fish weighed in front of you</b><span data-i18n="p.2p">Fish sold by weight goes on the scale at your table, and you hear the total before it hits the grill.</span></div></div>
+      <div class="rline"><i data-icon="eye"></i><div><b data-i18n="p.3h">“Per piece” is always said out loud</b><span data-i18n="p.3p">Shrimp and anything else priced per piece is marked in bold, and the waiter says it out loud.</span></div></div>
+      <div class="rline"><i data-icon="shield"></i><div><b data-i18n="p.4h">Only what you ordered</b><span data-i18n="p.4p">Nothing lands on your table unless you asked. If something's free, like tea or fruit, we tell you it's free.</span></div></div>
+      <div class="rline"><i data-icon="receipt"></i><div><b data-i18n="p.5h">Itemised bill, every time</b><span data-i18n="p.5p">Every line, every price. Something looks off? The manager comes over and sorts it out.</span></div></div>
+      <div class="rtotal"><span data-i18n="p.total">SURPRISES</span><span dir="ltr">₺0.00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quote">
+  <div class="container promise" style="align-items:center">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="q.eyebrow">Know the total first</span>
+      <h2 style="font-size:clamp(36px,4.6vw,60px);margin-top:18px" data-i18n="q.h2">Build your table, get the exact sum on WhatsApp</h2>
+      <p class="muted" style="margin-top:20px;font-size:18px" data-i18n="q.p">Tap what you'd like and press the button. The message writes itself, and we reply with today's prices and the exact sum before you've left your hotel.</p>
+    </div>
+    <form class="quote reveal d2" id="quoteForm" onsubmit="return false">
+      <div class="q-row"><div><b>Balık dürüm</b><small data-i18n="q.i1">Fish wrap</small></div><div class="step" data-item="Balık dürüm"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Izgara balık</b><small data-i18n="q.i2">Grilled catch of the day</small></div><div class="step" data-item="Izgara balık"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Balık şiş</b><small data-i18n="q.i3">Fish skewers</small></div><div class="step" data-item="Balık şiş"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Karides</b><small data-i18n="q.i4">Shrimp (sizzling pan)</small></div><div class="step" data-item="Karides"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Ahtapot</b><small data-i18n="q.i5">Octopus</small></div><div class="step" data-item="Ahtapot"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Meze</b><small data-i18n="q.i6">Cold meze plates</small></div><div class="step" data-item="Meze"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-row"><div><b>Rakı / Şarap / Bira</b><small data-i18n="q.i7">Rakı, wine or beer</small></div><div class="step" data-item="Rakı / Şarap / Bira"><button type="button" data-d="-1" aria-label="−"><i data-icon="minus"></i></button><output>0</output><button type="button" data-d="1" aria-label="+"><i data-icon="plus"></i></button></div></div>
+      <div class="q-meta">
+        <label><span data-i18n="q.people">People</span><input id="qPeople" type="number" min="1" value="2"></label>
+        <label><span data-i18n="q.time">Arriving at</span><input id="qTime" type="time" value="20:00"></label>
+      </div>
+      <a class="btn btn-wa" id="qSend" target="_blank" rel="noopener"><i data-icon="wa"></i><span data-i18n="q.send">Send & get my total</span></a>
+    </form>
+  </div>
+</section>
+
+<section class="section alt" id="menu">
+  <div class="container" data-tabs>
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="menu.eyebrow">Menu</span><h2 data-i18n="menu.h2">From the sea, priced in plain sight</h2><p data-i18n="menu.p">Same prices you'll see at the table. Fish by weight gets weighed in front of you.</p></div>
+    <div class="tabs reveal">
+      <button class="tab active" data-tab="grill">Grill</button>
+      <button class="tab" data-tab="sea">Seafood</button>
+      <button class="tab" data-tab="meze">Meze</button>
+      <button class="tab" data-tab="drinks">Drinks</button>
+    </div>
+    <div class="panel active" data-panel="grill">
+      <div class="item"><div class="item-top"><span class="item-name">Balık Dürüm <span class="tag">guest favourite</span><small>Grilled fish wrap</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Grilled fish, onion, greens and sauce in crisp lavash.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Balık Ekmek<small>Fish sandwich</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">The Istanbul classic, in fresh bread.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Izgara Çipura / Levrek<small>Grilled sea bream / sea bass</small></span><span class="leader"></span><span class="item-price tbd">₺ ··· / kg</span></div><p class="item-desc">Whole fish with rocket, red onion and lemon. Weighed at your table.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Balık Şiş<small>Fish skewers</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Chunks of fish off the grill with onion, greens and lemon.</p></div>
+    </div>
+    <div class="panel" data-panel="sea">
+      <div class="item"><div class="item-top"><span class="item-name">Tereyağlı Karides<small>Shrimp in butter, sizzling pan</small></span><span class="leader"></span><span class="item-price tbd">₺ ··· <b style="color:var(--accent)">/ piece</b></span></div><p class="item-desc">Priced per piece. The waiter confirms how many before cooking.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Ahtapot<small>Octopus</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Sautéed with peppers and tomato. Ask to see the portion first.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Kalamar<small>Calamari</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Crisp-fried rings with lemon.</p></div>
+    </div>
+    <div class="panel" data-panel="meze">
+      <div class="item"><div class="item-top"><span class="item-name">Soğuk Mezeler<small>Cold meze of the day</small></span><span class="leader"></span><span class="item-price tbd">₺ ··· / plate</span></div><p class="item-desc">Pick from the meze tray. Each plate has its own price on the menu.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Mevsim Salata<small>Seasonal salad</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Patates<small>Fries</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+    </div>
+    <div class="panel" data-panel="drinks">
+      <div class="item"><div class="item-top"><span class="item-name">Rakı<small>35 cl / 70 cl</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">The bottle price is on the menu and on the bill. Same number.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Şarap · Bira<small>Wine · Beer</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Taze sıkma portakal<small>Fresh orange juice</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Çay<small>Turkish tea</small></span><span class="leader"></span><span class="item-price" data-i18n="free">on the house</span></div></div>
+    </div>
+    <p class="menu-note"><i data-icon="receipt"></i><span data-i18n="menu.note">The restaurant fills in the prices here, and they match the printed menu.</span></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="gal.eyebrow">Gallery</span><h2 data-i18n="gal.h2">Day by the water, night under the lights</h2></div>
+    <div class="gallery reveal" style="columns:2 320px">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdrVgfUo3nFUWqCBTDrqzZPmheNQlRXfiiduQKgQed-JXjCUjDR0xmvEwnwzcHjKNoGOqT4FbZqlG0JO4CnqYiwWJ2mE6B0Y1zJNoAJr5395dBzi0wE0a4SOf9TzzSmtGmw9VPerivNKDpL=w900" alt="Kuytu Balık terrace by day" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLctFX6EuIGJ0x-q2AuzHDLgiPU17okMjY2orUIsyOmkq0RfXFGu1hgsO8N6rLd2VzoiKoe31XH69s-MNPFEt51ts1e7ta8ztX5UJCg58R1CM3XVutjCsDVj3e5GaasbauRI8iqkDa7rDFaY=w900" alt="Shrimp in a sizzling pan" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfaISLFFXHAxbsizqaD-ElsBq_7s9tw0bq7ZOKtm995WLQrBRrHszvn6nwg0lottjoGpBWsxxFOx5_Wdf6ckLeFJL0oAyLqy_UrRVLw_bqJCyEqQf_85NDqn_wzdr3Y1ktXKPqsJZy2br4h=w900" alt="Grilled sea bream" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLckg9nztSLeiVlGSwI93bDBjqCTZ4q8rj1gyVvEOpGUTVcVfRerfUCyYywAePrwWx9POgTaioPgXhl35JvaRTCLdEEhvQ-d-Q4qoiDn61dGLRfUKabhbNXkowDX5TkkX6pUUQio3BXI39wI=w900" alt="Waterfront at night" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="rev.eyebrow">Guests about us</span><h2 data-i18n="rev.h2">“Better than the famous place”</h2><p data-i18n="rev.p">Real Google reviews. If a guest wrote in another language, we translated it.</p></div>
+    <div class="reviews-top">
+      <div class="review-feature reveal">
+        <blockquote data-i18n="rv.1">“A rustic spot right by the sea. We loved the fish wrap. I've eaten at the famous place too, and this one is better. You have to try it.”</blockquote>
+        <footer><span class="avatar" style="background:rgba(8,19,31,.15);color:#08131f">S</span><span>Sena Y.<span class="meta" style="color:inherit;opacity:.75">★★★★★ · <span data-i18n="from.tr">Google · translated from Turkish</span></span></span></footer>
+      </div>
+      <div class="score reveal d2">
+        <span class="five">565</span>
+        <span style="margin-top:8px"><span class="stars" data-stars="5"></span></span>
+        <p class="muted" style="margin:10px 0 24px" data-i18n="rev.five">guests gave Kuytu five stars on Google</p>
+        <p class="meta" style="margin-bottom:12px" data-i18n="rev.topics">What guests mention most</p>
+        <div class="chips"><span class="chip"><span data-i18n="ch.1">fish wrap</span><em>22</em></span><span class="chip"><span data-i18n="ch.2">fish sandwich</span><em>11</em></span><span class="chip"><span data-i18n="ch.3">Bosphorus view</span><em>10</em></span><span class="chip"><span data-i18n="ch.4">complimentary tea</span><em>6</em></span><span class="chip"><span data-i18n="ch.5">meze</span><em>4</em></span><span class="chip"><span data-i18n="ch.6">sea view</span><em>4</em></span></div>
+        <a class="g-link" href="https://www.google.com/maps/search/?api=1&query=Kuytu%20bal%C4%B1k%20Makarac%C4%B1lar%20Cd.%2033%20Beyo%C4%9Flu" target="_blank" rel="noopener"><i data-icon="google"></i><span data-i18n="rev.all">All reviews on Google</span><i data-icon="arrow"></i></a>
+      </div>
+    </div>
+    <div class="review-grid">
+      <article class="review reveal"><div class="stars" data-stars="5"></div><p data-i18n="rv.2">Everything was very tasty and atmospheric, with <span class="hl">80s and 90s music: ABBA, Queen, the Rolling Stones, Roxette</span>. The manager and waiters were really friendly and cheerful.</p><footer><span class="avatar">A</span><span>Anita F.<span class="meta" data-i18n="from.ru">Google · translated from Russian</span></span></footer></article>
+      <article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.3">I came with my parents. <span class="hl">Beautiful view, very tasty food, perfect service.</span> The manager speaks Russian, we were delighted, and they even treated us to watermelon.</p><footer><span class="avatar">K</span><span>Kristina K.<span class="meta" data-i18n="from.ru">Google · translated from Russian</span></span></footer></article>
+      <article class="review reveal d2"><div class="stars" data-stars="5"></div><p data-i18n="rv.4">A wonderful experience, kind people and <span class="hl">really tasty fish</span>. They served us tea and coffee for free, and the staff are friendly. Worth trying.</p><footer><span class="avatar">A</span><span>Abdulaziz R.<span class="meta" data-i18n="from.ar">Google · translated from Arabic</span></span></footer></article>
+      <article class="review reveal"><div class="stars" data-stars="5"></div><p data-i18n="rv.5">Nice atmosphere, a fun place. <span class="hl">The mezes are wonderful.</span></p><footer><span class="avatar">Y</span><span>YaSoCaNo<span class="meta" data-i18n="from.tr">Google · translated from Turkish</span></span></footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="visit.eyebrow">Find us</span><h2 data-i18n="visit.h2">Makaracılar Caddesi 33, on the water</h2><p data-i18n="visit.p">On the waterfront between Galata Bridge and the fish market. Look for the blue house with the round Kuytu Balık sign.</p></div>
+    <div class="visit">
+      <div class="map reveal"><iframe title="Kuytu Balık on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Kuytu%20bal%C4%B1k%2C%20Makarac%C4%B1lar%20Cd.%20No%3A33%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul&z=17&output=embed"></iframe></div>
+      <div class="info reveal d2">
+        <h3>Kuytu Balık</h3>
+        <div class="info-row"><i data-icon="pin"></i><span>Arap Cami Mah., Makaracılar Cd. No:33, 34427 Beyoğlu / İstanbul</span></div>
+        <div class="info-row"><i data-icon="phone"></i><a href="tel:+905344112147" dir="ltr">+90 534 411 21 47</a></div>
+        <div class="info-row"><i data-icon="clock"></i><span data-status></span></div>
+        <table class="hours"><tbody data-hours-table></tbody></table>
+        <div class="btns">
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Kuytu%20bal%C4%B1k%2C%20Makarac%C4%B1lar%20Cd.%20No%3A33%2C%20Beyo%C4%9Flu" target="_blank" rel="noopener"><i data-icon="map"></i><span data-i18n="cta.route">Get directions</span></a>
+          <a class="btn btn-wa btn-sm" data-wa="book"><i data-icon="wa"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand">Kuytu Balık<small>Karaköy · on the water</small></a>
+    <span>© <span data-year></span> Kuytu Balık · Makaracılar Cd. No:33, Beyoğlu</span>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+905344112147"><i data-icon="phone"></i><span data-i18n="m.call">Call</span></a>
+  <a class="wa" data-wa="book"><i data-icon="wa"></i>WhatsApp</a>
+  <a href="#quote"><i data-icon="receipt"></i><span data-i18n="m.quote">Total</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="shared/site.js"></script>
+<script>
+(() => {
+  const form = document.getElementById('quoteForm'), send = document.getElementById('qSend');
+  form.querySelectorAll('.step').forEach(st => st.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const o = st.querySelector('output'); o.textContent = Math.max(0, (+o.textContent) + (+b.dataset.d)); build();
+  }));
+  form.addEventListener('input', build);
+  document.addEventListener('langchange', build);
+  function build() {
+    const t = SITE.tr, lines = [];
+    form.querySelectorAll('.step').forEach(st => { const n = +st.querySelector('output').textContent; if (n) lines.push(`• ${n} × ${st.dataset.item}`); });
+    const msg = [t('wa.qhead'), lines.length ? lines.join('\n') : t('wa.qempty'),
+      `${t('wa.qpeople')}: ${document.getElementById('qPeople').value || '…'}`,
+      `${t('wa.qtime')}: ${document.getElementById('qTime').value || '…'}`].join('\n');
+    send.href = SITE.waUrl(msg);
+  }
+  build();
+})();
+</script>
+</body>
+</html>
